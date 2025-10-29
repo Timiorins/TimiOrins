@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=ytb b, initial-scale=1.0">
+    <title>Timi Orins</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <div class="container">
+        <div class="head-text">
+            <h1 class="TimiHead">Timi Orins</h1>
+            <h1>Books I've read</h1>
+            <p>Tiny summary but <strong>detailed notes for each.</strong> The use of ISBN number to find it from your local library or anywhere else. <strong>This page will constantly update as I read more,</strong>
+            so bookmark if you want to check back in a few months.</p>
+            <p>Sorted with <strong>my top recommendations up top.</strong> Sort by 
+            <a href="/?sort=title" id="sort-title">title</a> 
+            , 
+            <a href="/?sort=date" id="sort-date">newest</a>
+            , 
+            <a href="/?sort=rating" id="sort-rating">best</a>
+            </p>
+            <a id="newPostBtn" href="/new">New Book</a>
+        </div>
+        <hr>
+        <ul id="bookList">
+            <% for(let book of listBooks){ %>
+                <li>
+                        <img class="img" src="https://covers.openlibrary.org/b/isbn/<%= book.isbn %>-M.jpg" />
+                        <div class="book-text">
+                            <h2>
+                                <%= book.title %>
+                            </h2>
+                            <small>
+                                Date Read: <%= book.record_date %> . How Strongly Do I recommend it: 
+                                <strong><%= book.rating %></strong>
+                                /10
+                            </small>
+                            <p>
+                                <%= book.reviews %> 
+                            </p>
+                            <p>
+                                You can reaad my other notes or go to Amazon page to check out the books
+                            </p>
+                        </div>
+                        <div class="book-actions">
+                            <a class="edit" href="/edit/<%= book.id %>">Edit</a>
+                            <a class="delete" href="/delete/<%= book.id %>">Delete</a>
+                        </div>
+                </li>
+            <%}%>
+        </ul>
+    </div>
+</body>
+</html>

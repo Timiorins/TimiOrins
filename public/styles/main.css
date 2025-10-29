@@ -1,0 +1,207 @@
+ /* Reset some default browser styles */
+body,
+h1,
+h2,
+p,
+ul,
+li,
+form,
+input,
+textarea,
+button,
+a {
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+    background-color: #010711;
+    color: #fbfbfb;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #010711;
+    padding: 20px 40px;
+    color: #ddd;
+}
+
+.TimiHead{
+    font-size: 3rem;
+}
+
+h1{
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(74, 182, 28);
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+#newPostBtn {
+    margin: 10px 0;
+    background-color: #2ecc71;
+    padding: 10px 15px;
+    font-size: 1em;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border: none;
+    color: #ddd;
+    text-align: center;
+    text-decoration: none;
+}
+
+#newPostBtn:hover {
+    background-color: #27ae60;
+}
+
+
+ul {
+    list-style-type: none;
+}
+  
+li{
+    padding: 20px 0;
+    margin-top: 50px;
+    
+    margin-bottom: 100px;
+    padding: 0;
+}
+
+
+li:last-child {
+    border-bottom: none;
+}
+
+
+img{
+    float:left ;
+    margin-right: 30px;
+    margin-bottom: 5px;
+    width: 120px;
+}
+
+.book-text{
+    padding-top: 0;
+}
+
+
+h2{
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+p,
+input,
+textarea {
+  margin-bottom: 20px;
+}
+
+small {
+    display: block;
+    margin-bottom: 20px;
+    color: #888;
+}
+
+
+.book-actions{
+    clear: both;
+    margin-top: 10px;
+}
+
+
+.edit,
+.delete {
+    text-decoration: none;
+    background-color: #007bff;
+    color: #ddd;
+    padding: 10px;
+    font-size: 1em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-right: 10px;
+}
+
+.edit:hover,
+.delete:hover{
+    text-decoration: none;
+    background-color: #0056b3;
+}
+
+.delete {
+    background-color: #e74c3c;
+}
+  
+.delete:hover {
+    background-color: #c0392b;
+}
+
+.modification-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #010711;
+    padding: 20px 40px;
+    color: #ddd;
+}
+
+input,
+textarea {
+  width:875px;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 1em;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #1b72d0;
+}
+
+@media only screen and (max-width: 980px) {
+    input, 
+    textarea {
+        width:100%;
+        border: 2px solid #ddd;
+        padding: 0;
+    }
+  }
+
+button {
+    text-decoration: none;
+    background-color: #007bff;
+    color: #ddd;
+    padding: 10px;
+    font-size: 1em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+  
+button.full-width {
+    display: block;
+    text-align: center;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #0056b3;
+}

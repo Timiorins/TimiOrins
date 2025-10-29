@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=ytb b, initial-scale=1.0">
+    <title>Edit Timi Orins</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <div class="modification-container">
+        <h1>
+            <%= heading %> 
+        </h1>
+    
+        <% if (book) { %>
+           <form id="editForm" method="post" action="/edit">
+                <input type="hidden" name="updatedBookId" value="<%= book.id %>">
+                <input type="text" name="updatedBookIsbn" value="<%=book.isbn%>">
+                <input type="text" name="updatedBookTitle" value="<%=book.title %>">
+                <input type="number" min="1" max="10" name="updatedBookRating" value="<%=book.rating %>">
+                <textarea name="updatedBookReviews" rows="10"><%=book.reviews %></textarea>
+                <button class="full-width" type="submit">
+                <%= submit %>
+                </button>
+           </form>
+          <% } else {%>
+            <form id="newPostForm" method="post" action="/adds">
+                <input type="text" name="newIsbn" placeholder="ISBN" required>
+                <input type="text" name="newTitle" placeholder="Title" required>
+                <input type="number" min="1" max="10" name="newRating" placeholder="Rating/ 10" required >
+                <textarea name="newReviews" placeholder="Reviews" required rows="10"></textarea>
+                <button class="full-width" type="submit">
+                <%= submit %>
+              </button>
+            </form>
+            <% } %>
+    
+      </div>
+</body>
